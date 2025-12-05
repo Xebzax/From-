@@ -1,0 +1,33 @@
+<!-- Logo #2: Icon + Wordmark (Black Phone Icon + Brand Text) -->
+<!DOCTYPE html>
+<html>
+<body style="background:#f5f5f5; padding:20px; font-family:Arial;">
+
+<h2>mngti apple ke — Logo #2 (SVG Export)</h2>
+
+<!-- Main SVG Logo -->
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120">
+  <!-- Phone icon -->
+  <rect x="20" y="20" rx="12" ry="12" width="60" height="90" fill="#111827"/>
+  <circle cx="50" cy="35" r="4" fill="#FFFFFF"/>
+  
+  <!-- Text wordmark -->
+  <text x="110" y="65" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="600" fill="#111827">mngti</text>
+  <text x="245" y="65" font-family="Poppins, Arial, sans-serif" font-size="42" fill="#0B5FFF">apple</text>
+  <text x="365" y="65" font-family="Inter, Arial, sans-serif" font-size="30" fill="#6B7280">ke</text>
+</svg>
+
+<p>✔ This is the full official logo in SVG format.<br>
+You can right‑click → Save as SVG, or I can generate PNG versions in any size you want.</p>
+
+<hr>
+<h3>Favicon (Square Badge)</h3>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="55" fill="#111827"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Poppins" font-size="50" fill="#0B5FFF">m</text>
+</svg>
+
+<p>✔ This is the favicon/app‑icon style badge.</p>
+
+</body>
+</html>
